@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sudoku Game - Welcome</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="welcome-page">
+    <div class="animated-bg">
+        <div class="gradient-orb orb-1"></div>
+        <div class="gradient-orb orb-2"></div>
+        <div class="gradient-orb orb-3"></div>
+    </div>
+
+    <div class="welcome-container">
+        <h1 class="welcome-title">
+            <span class="gradient-text">Let's Play Sudoku!</span>
+        </h1>
+        <p class="welcome-subtitle">Challenge your mind with the ultimate number puzzle</p>
+
+        <div class="button-group">
+            <button class="btn btn-primary" onclick="window.location.href='levels.html'">
+                <span>✓</span> Yes, Let's Play!
+            </button>
+            <button class="btn btn-secondary" onclick="exitGame()">
+                <span>✗</span> No, Exit
+            </button>
+        </div>
+    </div>
+
+    <script>
+        function exitGame() {
+            // Show goodbye message immediately
+            const container = document.querySelector('.welcome-container');
+            container.innerHTML = `
+                <div style="animation: fadeIn 0.5s ease-in-out;">
+                    <h1 class="welcome-title">
+                        <span class="gradient-text">Thanks for Visiting! 👋</span>
+                    </h1>
+                    <p class="welcome-subtitle">Hope to see you again soon!</p>
+                    <p style="margin-top: 20px; color: rgba(255, 255, 255, 0.6);">You can now close this tab or click below to play</p>
+                    <div class="button-group" style="margin-top: 30px;">
+                        <button class="btn btn-primary" onclick="window.location.href='levels.html'">
+                            Actually, Let's Play!
+                        </button>
+                    </div>
+                </div>
+            `;
+        }
+    </script>
+</body>
+
+</html>
