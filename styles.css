@@ -469,8 +469,6 @@ body {
 .sudoku-cell:nth-child(n+46):nth-child(-n+54) {
     border-bottom: 3px solid rgba(255, 255, 255, 0.3);
 }
-
-/* ===== GAME CONTROLS ===== */
 .game-controls {
     display: flex;
     gap: 15px;
