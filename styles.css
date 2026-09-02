@@ -75,8 +75,6 @@ body {
         transform: translate(-100px, 100px) scale(0.9);
     }
 }
-
-/* ===== WELCOME PAGE ===== */
 .welcome-page {
     display: flex;
     align-items: center;
@@ -147,8 +145,6 @@ body {
         transform: translateY(0);
     }
 }
-
-/* ===== BUTTONS ===== */
 .btn {
     padding: 15px 40px;
     font-size: 1.1rem;
