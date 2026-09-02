@@ -373,8 +373,6 @@ body {
     opacity: 0.5;
     background: rgba(239, 68, 68, 0.2);
 }
-
-/* ===== SUDOKU BOARD ===== */
 .sudoku-board {
     display: grid;
     grid-template-columns: repeat(9, 1fr);
