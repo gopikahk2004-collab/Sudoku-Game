@@ -18,8 +18,6 @@ A modern, interactive Sudoku game with three difficulty levels, real-time valida
 - **Responsive Design**: Works on desktop, tablet, and mobile devices
 
 ## File Structure 📁
-
-```
 sudo/
 ├── index.html       # Welcome page
 ├── levels.html      # Difficulty selection
